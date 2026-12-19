@@ -1,6 +1,5 @@
 'use client';
 
-import { useTonConnectButton } from '@tonconnect/ui-react';
 
 interface HeaderProps {
   tgUser: { id: string; name: string; username?: string };
